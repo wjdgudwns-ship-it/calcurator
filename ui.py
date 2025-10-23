@@ -26,7 +26,7 @@ class SumWidget(QtWidgets.QWidget):
         self.edit_b.setValidator(QtGui.QDoubleValidator())
 
         self.add_btn = QtWidgets.QPushButton("add")
-        self.result_label = QtWidgets.QLabel("결과: ")
+        self.result_label = QtWidgets.QLabel("result: ")
 
         # 레이아웃에 위젯 추가
         layout.addWidget(self.edit_a)
@@ -70,11 +70,11 @@ class SumWidget(QtWidgets.QWidget):
 
             # 결과가 정수이면 정수 형태로 표시
             if result.is_integer():
-                self.result_label.setText(f"결과: {int(result)}")
+                self.result_label.setText(f"result: {int(result)}")
             else:
-                self.result_label.setText(f"결과: {result}")
+                self.result_label.setText(f"result: {result}")
             # f-string의 'g' 포맷을 사용하여 소수점 아래가 0이면 정수처럼 표시
-            self.result_label.setText(f"결과: {result:g}")
+            self.result_label.setText(f"result: {result:g}")
 
         except ValueError:
             # 이 경우는 거의 발생하지 않지만, 안정성을 위해 유지합니다.
