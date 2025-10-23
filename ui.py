@@ -25,7 +25,7 @@ class SumWidget(QtWidgets.QWidget):
         # 숫자만 입력 가능하도록 Validator 설정
         self.edit_b.setValidator(QtGui.QDoubleValidator())
 
-        self.add_btn = QtWidgets.QPushButton("더하기")
+        self.add_btn = QtWidgets.QPushButton("add")
         self.result_label = QtWidgets.QLabel("결과: ")
 
         # 레이아웃에 위젯 추가
